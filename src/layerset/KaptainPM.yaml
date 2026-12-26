@@ -1,4 +1,4 @@
-apiVersion: kaptain.org/1.15
+apiVersion: kaptain.org/1.39
 kind: kubernetes-app-docker-dockerfile
 metadata:
   labels:
